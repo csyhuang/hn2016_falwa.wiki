@@ -1,4 +1,4 @@
-## Package description: _hn2016_falwa_
+## Package description
 
 _hn2016_falwa_ is a Python package for computing finite-amplitude Local Wave Activity (FALWA) introduced in Huang and Nakamura (2016), which measures how extreme the jet stream is meandering at midlatitudes, from gridded climate data. 
 
